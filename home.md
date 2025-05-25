@@ -1,3 +1,3 @@
 Welcome to the mapify wiki!
 
-In the sidebar to the right, you can find all wiki entries listed.
+You can find a table of contents in the sidebar to the right ->
